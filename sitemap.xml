@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://vizeerasmus.com/</loc><lastmod>2026-09-07</lastmod><priority>1.0</priority></url>
+<url><loc>https://vizeerasmus.com/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority></url>
 <url><loc>https://vizeerasmus.com/campus-france-danismanlik</loc><lastmod>2026-09-15</lastmod><priority>0.9</priority></url>
 <url><loc>https://vizeerasmus.com/ulkeler</loc><lastmod>2026-08-18</lastmod><priority>0.9</priority></url>
 <url><loc>https://vizeerasmus.com/rehberler</loc><lastmod>2026-08-18</lastmod><priority>0.9</priority></url>
@@ -25,9 +25,9 @@
 <url><loc>https://vizeerasmus.com/blog/almanya-erasmus-varis-sonrasi-kayit-oturum</loc><lastmod>2026-08-24</lastmod><priority>0.8</priority></url>
 <url><loc>https://vizeerasmus.com/asistan</loc><lastmod>2026-08-18</lastmod></url>
 <url><loc>https://vizeerasmus.com/evrak-kontrolu</loc><lastmod>2026-08-18</lastmod></url>
-<url><loc>https://vizeerasmus.com/haberler</loc><lastmod>2026-08-18</lastmod></url>
-<url><loc>https://vizeerasmus.com/topluluk</loc><lastmod>2026-08-18</lastmod></url>
-<url><loc>https://vizeerasmus.com/ulkeler/almanya</loc><lastmod>2026-08-24</lastmod><priority>0.8</priority></url>
+<url><loc>https://vizeerasmus.com/haberler</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://vizeerasmus.com/topluluk</loc><lastmod>2026-12-21</lastmod></url>
+<url><loc>https://vizeerasmus.com/ulkeler/almanya</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
 <url><loc>https://vizeerasmus.com/ulkeler/avusturya</loc><lastmod>2026-08-18</lastmod></url>
 <url><loc>https://vizeerasmus.com/ulkeler/belcika</loc><lastmod>2026-08-18</lastmod></url>
 <url><loc>https://vizeerasmus.com/ulkeler/bulgaristan</loc><lastmod>2026-08-18</lastmod></url>
@@ -35,13 +35,13 @@
 <url><loc>https://vizeerasmus.com/ulkeler/danimarka</loc><lastmod>2026-08-18</lastmod></url>
 <url><loc>https://vizeerasmus.com/ulkeler/estonya</loc><lastmod>2026-08-18</lastmod></url>
 <url><loc>https://vizeerasmus.com/ulkeler/finlandiya</loc><lastmod>2026-08-18</lastmod></url>
-<url><loc>https://vizeerasmus.com/ulkeler/fransa</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
+<url><loc>https://vizeerasmus.com/ulkeler/fransa</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
 <url><loc>https://vizeerasmus.com/ulkeler/hirvatistan</loc><lastmod>2026-08-18</lastmod></url>
-<url><loc>https://vizeerasmus.com/ulkeler/hollanda</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
+<url><loc>https://vizeerasmus.com/ulkeler/hollanda</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
 <url><loc>https://vizeerasmus.com/ulkeler/ispanya</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
 <url><loc>https://vizeerasmus.com/ulkeler/isvec</loc><lastmod>2026-08-18</lastmod></url>
 <url><loc>https://vizeerasmus.com/ulkeler/isvicre</loc><lastmod>2026-08-18</lastmod></url>
-<url><loc>https://vizeerasmus.com/ulkeler/italya</loc><lastmod>2026-08-18</lastmod><priority>0.8</priority></url>
+<url><loc>https://vizeerasmus.com/ulkeler/italya</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
 <url><loc>https://vizeerasmus.com/ulkeler/izlanda</loc><lastmod>2026-08-18</lastmod></url>
 <url><loc>https://vizeerasmus.com/ulkeler/letonya</loc><lastmod>2026-10-11</lastmod><priority>0.8</priority></url>
 <url><loc>https://vizeerasmus.com/ulkeler/lihtenstayn</loc><lastmod>2026-08-18</lastmod></url>
@@ -56,4 +56,8 @@
 <url><loc>https://vizeerasmus.com/ulkeler/slovakya</loc><lastmod>2026-08-18</lastmod></url>
 <url><loc>https://vizeerasmus.com/ulkeler/slovenya</loc><lastmod>2026-08-18</lastmod></url>
 <url><loc>https://vizeerasmus.com/ulkeler/yunanistan</loc><lastmod>2026-08-18</lastmod></url>
+  <url><loc>https://vizeerasmus.com/haberler/erasmus-programme-guide-2026</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vizeerasmus.com/haberler/erasmus-yurt-disi-staj-hareketliligi</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vizeerasmus.com/haberler/erasmus-universite-basvuru-sureci</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://vizeerasmus.com/haberler/erasmus-resmi-kaynaklar</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>

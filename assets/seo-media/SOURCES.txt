@@ -1,0 +1,34 @@
+WebP sources
+Flagpedia: https://flagpedia.net/download (public domain)
+Unsplash: https://unsplash.com/license (general commercial use license; depicted people, trademarks or property rights and individual provenance not independently verified)
+assets/seo-media/de.webp	https://flagcdn.com/w80/de.png
+assets/seo-media/at.webp	https://flagcdn.com/w80/at.png
+assets/seo-media/be.webp	https://flagcdn.com/w80/be.png
+assets/seo-media/bg.webp	https://flagcdn.com/w80/bg.png
+assets/seo-media/cz.webp	https://flagcdn.com/w80/cz.png
+assets/seo-media/dk.webp	https://flagcdn.com/w80/dk.png
+assets/seo-media/ee.webp	https://flagcdn.com/w80/ee.png
+assets/seo-media/fi.webp	https://flagcdn.com/w80/fi.png
+assets/seo-media/fr.webp	https://flagcdn.com/w80/fr.png
+assets/seo-media/hr.webp	https://flagcdn.com/w80/hr.png
+assets/seo-media/nl.webp	https://flagcdn.com/w80/nl.png
+assets/seo-media/es.webp	https://flagcdn.com/w80/es.png
+assets/seo-media/se.webp	https://flagcdn.com/w80/se.png
+assets/seo-media/ch.webp	https://flagcdn.com/w80/ch.png
+assets/seo-media/it.webp	https://flagcdn.com/w80/it.png
+assets/seo-media/is.webp	https://flagcdn.com/w80/is.png
+assets/seo-media/lv.webp	https://flagcdn.com/w80/lv.png
+assets/seo-media/li.webp	https://flagcdn.com/w80/li.png
+assets/seo-media/lt.webp	https://flagcdn.com/w80/lt.png
+assets/seo-media/lu.webp	https://flagcdn.com/w80/lu.png
+assets/seo-media/hu.webp	https://flagcdn.com/w80/hu.png
+assets/seo-media/mt.webp	https://flagcdn.com/w80/mt.png
+assets/seo-media/no.webp	https://flagcdn.com/w80/no.png
+assets/seo-media/pl.webp	https://flagcdn.com/w80/pl.png
+assets/seo-media/pt.webp	https://flagcdn.com/w80/pt.png
+assets/seo-media/ro.webp	https://flagcdn.com/w80/ro.png
+assets/seo-media/sk.webp	https://flagcdn.com/w80/sk.png
+assets/seo-media/si.webp	https://flagcdn.com/w80/si.png
+assets/seo-media/gr.webp	https://flagcdn.com/w80/gr.png
+assets/seo-media/photo-1522708323590-d24dbb6b0267.webp	https://images.unsplash.com/photo-1522708323590-d24dbb6b0267
+assets/seo-media/photo-1467269204594-9661b134dd2b.webp	https://images.unsplash.com/photo-1467269204594-9661b134dd2b

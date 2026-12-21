@@ -72,7 +72,7 @@ export default {
     };
     const metaType = staticMetaTypes[url.pathname] ||
       (/^\/[a-f0-9]{32}\.txt$/i.test(url.pathname) ? "text/plain; charset=utf-8" : null);
-    if (isCustomDomain && url.protocol === "https:" && metaType &&
+    if (isCustomDomain && url.protocol === "https:" && (url.hostname === SITE_HOST || url.pathname === "/BingSiteAuth.xml") && metaType &&
         (request.method === "GET" || request.method === "HEAD")) {
       const asset = await env.ASSETS.fetch(request);
       const assetHeaders = new Headers(asset.headers);
@@ -130,7 +130,7 @@ export default {
     const canonical = canonicalUrl(url);
     const html = await response.text();
     if (isHomepageFallback(html, url.pathname)) return notFoundResponse(headers);
-    const body = replaceSeoUrl(html, canonical).replace(/src=(["'])([^"']*country-data\.js)(?:\?[^"']*)?\1/g, 'src="$2?v=20261025-seo"');
+    const body = replaceSeoUrl(html, canonical).replace(/src=(["'])([^"']*country-data\.js)(?:\?[^"']*)?\1/g, 'src="$2?v=20261221-seo"');
     headers.delete("content-length");
     headers.set("Link", `<${canonical}>; rel="canonical"`);
 

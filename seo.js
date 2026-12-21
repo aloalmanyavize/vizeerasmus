@@ -88,7 +88,8 @@
   }
   let ld=document.getElementById('ve-auto-schema');
   if(!ld){ld=document.createElement('script');ld.id='ve-auto-schema';ld.type='application/ld+json';document.head.appendChild(ld);}
-  ld.textContent=JSON.stringify({'@context':'https://schema.org','@graph':graph});
+  const staticTypes = new Set([...document.querySelectorAll('script[type="application/ld+json"]')].filter(s=>s!==ld).flatMap(s=>{try{const d=JSON.parse(s.textContent);return (d['@graph']||[d]).flatMap(n=>n['@type']||[])}catch{return []}}));
+  ld.textContent=JSON.stringify({'@context':'https://schema.org','@graph':graph.filter(n=>!staticTypes.has(n['@type']))});
 
   const special={
     almanya:{id:'de',title:'Almanya Erasmus başvurusunda kritik dosya kontrolü',intro:'Almanya Erasmus dosyasında kabul belgesi, Learning Agreement, hareketlilik tarihleri, hibe veya diğer finans kanıtları, sigorta ve konaklama planının birbiriyle tutarlı olması önemlidir. Öğrenim ve staj hareketliliklerinde belge türleri benzer görünse de ev sahibi kurum ve faaliyet içeriği farklılaşabilir.',items:['Kabul belgesindeki başlangıç ve bitiş tarihleri ile vize başvuru kategorisinin uyumu','Learning Agreement bilgilerinin kabul belgesi ve üniversite yazılarıyla tutarlılığı','Hibe yazısı, ek finans kaynağı ve planlanan kalış süresinin birlikte değerlendirilmesi','Sağlık veya seyahat sigortasının hareketlilik dönemine uygunluğu','Konaklama planı ve Almanya’ya varış sonrası kayıt adımlarının önceden hazırlanması'],note:'Kesin evrak listesi ve başvuru kanalı zaman içinde değişebileceğinden Almanya’nın Türkiye’deki resmî temsilciliklerinin güncel açıklamaları başvuru öncesinde yeniden kontrol edilmelidir.'},
