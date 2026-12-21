@@ -130,7 +130,7 @@ export default {
     const canonical = canonicalUrl(url);
     const html = await response.text();
     if (isHomepageFallback(html, url.pathname)) return notFoundResponse(headers);
-    const body = replaceSeoUrl(html, canonical).replace(/src=(["'])([^"']*country-data\.js)(?:\?[^"']*)?\1/g, 'src="$2?v=20261221-seo"');
+    const body = replaceSeoUrl(html, canonical).replace(/<\/head>/i, '<link rel="stylesheet" href="/assets/brand/brand.css?v=1"><link rel="icon" type="image/png" sizes="48x48" href="/assets/brand/favicon.png"></head>').replace(/src=(["'])([^"']*country-data\.js)(?:\?[^"']*)?\1/g, 'src="$2?v=20261221-seo"');
     headers.delete("content-length");
     headers.set("Link", `<${canonical}>; rel="canonical"`);
 

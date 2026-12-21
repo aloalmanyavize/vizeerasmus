@@ -1,0 +1,13 @@
+/* VizeErasmus brand and question card layout */
+.navbar .brand-mark { background: #163300 url('/assets/brand/vizeerasmus-mark.webp') center / cover no-repeat !important; width:48px; height:48px; flex:0 0 48px; border-radius:12px; box-shadow:none!important; transform:none!important; font-size:0!important; }
+.navbar .brand-mark::after {content:none!important;}
+.navbar .brand:not(:has(.brand-mark)) {display:block; position:relative; padding-left:60px; min-height:48px; align-content:center; line-height:1.15;}
+.navbar .brand:not(:has(.brand-mark))::before {content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:12px;background:#163300 url('/assets/brand/vizeerasmus-mark.webp') center / cover no-repeat;}
+.navbar .brand strong {font-weight:800;letter-spacing:-.035em;}
+.navbar .brand small {letter-spacing:0;}
+.community-panel .question, .community-post {display:grid!important;grid-template-columns:minmax(0,1fr)!important;align-items:start;gap:8px;}
+.community-panel .question > div, .community-post > div {min-width:0; width:100%;overflow-wrap:anywhere;}
+.community-panel .question b,.community-post b {font-size:15px;line-height:1.5;}
+.community-panel .question small,.community-post small {font-size:12px;line-height:1.5;}
+.community-panel .question {padding:15px 0;}
+@media(max-width:580px){.navbar .brand-mark{width:40px;height:40px;flex-basis:40px}.navbar .brand:not(:has(.brand-mark)){padding-left:48px;min-height:40px}.navbar .brand:not(:has(.brand-mark))::before{width:40px;height:40px;border-radius:10px}}
