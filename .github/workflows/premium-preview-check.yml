@@ -1,0 +1,26 @@
+name: Premium preview responsive check
+on:
+  push:
+    branches: [premium-tasarim]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser-check:
+    if: github.ref == 'refs/heads/premium-tasarim'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - run: python3 -m http.server 8080 > /tmp/premium-http.log 2>&1 &
+      - run: node _tools/premium-responsive-check.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: premium-responsive-screens
+          path: /tmp/premium-screens/
