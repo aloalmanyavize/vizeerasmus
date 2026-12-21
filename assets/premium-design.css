@@ -65,3 +65,26 @@ body .p-contact-dock a{color:#fff!important}body .p-contact-dock a:last-child{co
 @media(max-width:767px){body header.nav .wrap{display:flex;align-items:center;justify-content:space-between}body header.nav nav.links,body .navbar .navrow nav{display:none!important}body header .p-mobile-menu{display:block!important}body .hero-stats>*{min-width:0}body .hero .hero-visual.campus-photo-hero{aspect-ratio:4/3!important}}
 .p-email-contact{display:block;text-align:center;padding:12px 16px;background:var(--p-primary);color:#fff!important;overflow-wrap:anywhere}
 .p-email-contact a{color:#fff!important;text-decoration:underline}
+
+
+/* Large, locally rendered country flags: homepage destination cards only. */
+body .destination-grid .city-art{
+  display:grid!important;place-items:center!important;isolation:isolate;
+  height:auto!important;min-height:160px!important;aspect-ratio:4/3;
+  padding:12px 12px 32px!important;overflow:hidden;
+  background:radial-gradient(ellipse at 36% 20%,#ffffff 0%,#eef3e9 58%,#d8e3d4 100%)!important;
+}
+body .destination-grid .city-art:before{content:none!important}
+body .destination-grid .city-art:after{content:""!important;position:absolute;inset:auto 0 0!important;height:4px!important;background:#82bd58!important;z-index:1}
+body .destination-grid .city-art .flag-svg{
+  position:relative!important;inset:auto!important;transform:none!important;
+  width:clamp(80px,62%,144px)!important;height:auto!important;aspect-ratio:3/2;
+  max-width:100%;border-radius:6px!important;box-shadow:0 7px 22px #152b3330,0 0 0 1px #152b3318;
+  grid-area:1/1;display:block;z-index:2;
+}
+body .destination-grid .city-art span{
+  position:absolute!important;inset:auto 10px 10px auto!important;z-index:3;
+  background:#17392e!important;color:#fff!important;border-radius:999px;padding:4px 10px;
+}
+body .destination-grid .destination{min-width:0}
+@media(max-width:480px){body .destination-grid .city-art{min-height:132px!important}}
