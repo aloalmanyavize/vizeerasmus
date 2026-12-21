@@ -76,7 +76,7 @@
 
   const graph=[
     {'@type':'WebSite','@id':SITE+'/#website',url:SITE+'/',name:'VizeErasmus',inLanguage:'tr-TR'},
-    {'@type':'Organization','@id':SITE+'/#organization',name:'VizeErasmus',url:SITE+'/',telephone:'+90 312 911 24 23',email:'info@vizeerasmus.com',contactPoint:[
+    {'@type':'Organization','@id':SITE+'/#organization',name:'VizeErasmus',url:SITE+'/',telephone:'+90 312 911 24 23',email:'alovizemm@gmail.com',contactPoint:[
       {'@type':'ContactPoint',telephone:'+90 312 911 24 23',contactType:'customer service',areaServed:'TR',availableLanguage:['tr']},
       {'@type':'ContactPoint',telephone:'+90 553 534 57 81',contactType:'customer support',areaServed:'TR',availableLanguage:['tr']}
     ]},
