@@ -1,0 +1,1 @@
+Gerçek fotoğraflar için bu dizine ofis-foto.webp ve ekip-foto.webp adlarıyla 1600×1000 veya benzer oranlı WebP görseller yükleyin. Önizlemede sahte ofis ya da insan fotoğrafı kullanılmaz. Fotoğraf alanı onaya kadar gizlidir.
