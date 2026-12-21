@@ -63,6 +63,31 @@ export default {
     const isCustomDomain = url.hostname === SITE_HOST || url.hostname === `www.${SITE_HOST}`;
     const path = cleanPath(url.pathname);
 
+    // Verification/search metadata are actual static files on either host.
+    // Serve these without the normal www/apex redirect or an SPA HTML fallback.
+    const staticMetaTypes = {
+      "/BingSiteAuth.xml": "application/xml; charset=utf-8",
+      "/sitemap.xml": "application/xml; charset=utf-8",
+      "/robots.txt": "text/plain; charset=utf-8",
+    };
+    const metaType = staticMetaTypes[url.pathname] ||
+      (/^\/[a-f0-9]{32}\.txt$/i.test(url.pathname) ? "text/plain; charset=utf-8" : null);
+    if (isCustomDomain && url.protocol === "https:" && metaType &&
+        (request.method === "GET" || request.method === "HEAD")) {
+      const asset = await env.ASSETS.fetch(request);
+      const assetHeaders = new Headers(asset.headers);
+      if (asset.status === 404 || (assetHeaders.get("content-type") || "").includes("text/html")) {
+        return new Response(request.method === "HEAD" ? null : "Not found", {
+          status: 404, headers: {"Content-Type": "text/plain; charset=utf-8", "X-Robots-Tag": "noindex", "Cache-Control": "no-store"},
+        });
+      }
+      if (asset.ok) {
+        assetHeaders.set("Content-Type", metaType);
+        return new Response(asset.body, {status: asset.status, statusText: asset.statusText, headers: assetHeaders});
+      }
+      return asset;
+    }
+
     // One public URL form: HTTPS + apex host + extensionless HTML paths.
     if (
       isCustomDomain &&

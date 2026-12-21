@@ -26,4 +26,12 @@ User-agent: Google-Extended
 Allow: /
 Disallow: /cdn-cgi/
 
+User-agent: Bingbot
+Allow: /
+Disallow: /cdn-cgi/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /cdn-cgi/
+
 Sitemap: https://vizeerasmus.com/sitemap.xml
